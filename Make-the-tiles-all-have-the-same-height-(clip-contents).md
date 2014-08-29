@@ -12,7 +12,6 @@
       &> a {
         display: block;
         height: 80px;
-        color: green;
       }
       .caption {
         height: 160px;
