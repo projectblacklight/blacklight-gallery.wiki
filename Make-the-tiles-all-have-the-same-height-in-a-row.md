@@ -18,4 +18,6 @@ Add this to your `application.css.scss`:
 }
 ```
 
+To achieve this result: 
+
 ![Example of blacklight-gallery with this style applied.](https://cloud.githubusercontent.com/assets/92044/4067806/e80576e2-2e31-11e4-986f-f825310ef884.png)
