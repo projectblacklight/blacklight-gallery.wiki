@@ -14,7 +14,7 @@ Copy the `blacklight_gallery.css.scss` file from the gem into your `app/assets/s
 
 ## Masonry view
 
-Using the masonry view requires adding jQuery and the masonry JS from the plugin. FIrst, add the following configuration to the Blacklight config:
+Using the masonry view requires adding jQuery and the masonry JS from the plugin. First, add the following configuration to the Blacklight config:
 
 ```ruby
 config.view.masonry(document_component: Blacklight::Gallery::DocumentComponent, icon: Blacklight::Gallery::Icons::MasonryComponent)
@@ -22,7 +22,7 @@ config.view.masonry(document_component: Blacklight::Gallery::DocumentComponent, 
 
 Copy the `blacklight_gallery.css.scss` file from the gem into your `app/assets/stylesheets` directory.
 
-If using Sprockets, append this to your `mainfest.js`:
+If using Sprockets, append this to your `manifest.js`:
 
 ```js
 //= link blacklight_gallery/manifest.js
