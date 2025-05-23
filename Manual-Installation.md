@@ -1,6 +1,6 @@
 Based on your application needs, you may want to include only some of the views provided by this plugin. This can help limit the number of assets included in your application. If you don't care and want everything this plugin provides, follow the installation instructions in the [README](https://github.com/projectblacklight/blacklight-gallery/blob/main/README.md).
 
-Instructions here are based on the `4.x` releases of this plugin, and would take the place of running the `blacklight_gallery:install` generator.
+Instructions here are based on the `4.x` and `5.x` releases of this plugin, and would take the place of running the `blacklight_gallery:install` generator.
 
 ## Gallery View
 
