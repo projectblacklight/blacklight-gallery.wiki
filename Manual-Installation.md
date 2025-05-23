@@ -40,7 +40,7 @@ If using Importmaps, include jQuery as a pin in your `importmap.rb`:
 pin "jquery", to: "https://code.jquery.com/jquery-3.7.1.min.js"
 ```
 
-Add import the required modules in your `application.js`:
+Import the required modules in your `application.js`:
 
 ```js
 import 'jquery'
