@@ -10,7 +10,7 @@ Using the gallery view does not require any additional javascript. Add the follo
 config.view.gallery(document_component: Blacklight::Gallery::DocumentComponent, icon: Blacklight::Gallery::Icons::GalleryComponent)
 ```
 
-Copy the `blacklight_gallery.css.scss` file from the gem into your `app/assets/stylesheets` directory.
+Copy the `_gallery.scss` file from the gem into your `app/assets/stylesheets` directory, and include it in your stylesheet entrypoint file.
 
 ## Masonry view
 
@@ -20,7 +20,7 @@ Using the masonry view requires adding jQuery and the masonry JS from the plugin
 config.view.masonry(document_component: Blacklight::Gallery::DocumentComponent, icon: Blacklight::Gallery::Icons::MasonryComponent)
 ```
 
-Copy the `blacklight_gallery.css.scss` file from the gem into your `app/assets/stylesheets` directory.
+Copy the `_masonry.scss` file from the gem into your `app/assets/stylesheets` directory, and include it in your stylesheet entrypoint.
 
 If using Sprockets, append this to your `manifest.js`:
 
@@ -49,4 +49,7 @@ import 'blacklight-gallery'
 
 ## Slideshow View
 
-You might as well use the `blacklight_gallery:install` generator. If you want to remove the other views, you can simply remove the lines that are added to your Blacklight configuration that are mentioned above for the other views.
+You might as well use the `blacklight_gallery:install` generator.  
+Copy the `_slideshow.scss` file from the gem into your `app/assets/stylesheets` directory, and include it in your stylesheet entrypoint.
+
+If you want to remove the other views, you can simply remove the lines that are added to your Blacklight configuration that are mentioned above for the other views.
